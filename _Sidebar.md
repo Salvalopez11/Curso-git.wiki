@@ -2,6 +2,5 @@
 
 [Instalaciones](Instalaciones)
 
-## Boody
 
 ### Footer
